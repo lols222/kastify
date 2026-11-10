@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0757e8"><title>Masuk · Kastify</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<main class="layout">
+  <section class="welcome" aria-label="Tentang Kastify">
+    <a class="brand" href="#" aria-label="Kastify beranda"><svg class="brand-mark" viewBox="0 0 60 60" aria-hidden="true"><path d="M9 5h13v34L9 51zM29 19 46 4h11L30 33z" fill="#0757e8"/><path d="m35 37 13 14H31l-9-8z" fill="#078b3b"/></svg><span>Kastify</span></a>
+    <div class="welcome-copy"><p class="eyebrow">KAS KELAS, LEBIH TERATUR</p><h1>Kelola kas kelas<br>dengan tenang.</h1><p class="lead">Setoran, pengeluaran, dan saldo kelas tercatat rapi di satu tempat.</p></div>
+    <div class="growth-art" aria-hidden="true"><svg viewBox="0 0 420 290"><ellipse cx="210" cy="255" rx="134" ry="19" fill="#477c5d" opacity=".12"/><ellipse cx="210" cy="228" rx="91" ry="24" fill="#d99b24"/><path d="M119 204v24c0 14 41 25 91 25s91-11 91-25v-24" fill="#efb942"/><ellipse cx="210" cy="204" rx="91" ry="24" fill="#ffd66e"/><path d="M210 194c-2-43 2-89 12-128" fill="none" stroke="#18864a" stroke-width="11" stroke-linecap="round"/><path d="M215 137c-45-4-72-29-66-62 35 0 65 21 70 52z" fill="#20a85b"/><path d="M221 111c6-38 35-60 70-57-1 36-25 62-65 72z" fill="#49c979"/><path d="M165 83c20 7 39 21 53 38m59-56c-19 15-36 31-49 49" fill="none" stroke="#b1efc5" stroke-width="4" stroke-linecap="round"/><path d="M76 171c21-22 39-25 58-16m151 4c20-12 38-30 53-53" fill="none" stroke="#0757e8" stroke-width="5" stroke-linecap="round"/><path d="m327 111 13-10 1 18" fill="none" stroke="#0757e8" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+  </section>
+  <section class="login-area"><form class="login-card" id="loginForm"><h2>Selamat datang</h2><p class="subhead">Masuk untuk melanjutkan ke akun kelasmu.</p>
+    <label for="email">Email</label><input id="email" name="email" type="email" autocomplete="username" placeholder="nama@email.com" required>
+    <label for="password">Kata sandi</label><div class="password"><input id="password" name="password" type="password" autocomplete="current-password" placeholder="Masukkan kata sandi" required><button type="button" id="togglePassword">Lihat</button></div>
+    <button class="submit" type="submit">Masuk</button><p class="notice" id="notice" role="status" aria-live="polite"></p>
+  </form></section>
+</main>
+<script>
+const pass=document.getElementById('password'),toggle=document.getElementById('togglePassword');
+toggle.addEventListener('click',()=>{const show=pass.type==='password';pass.type=show?'text':'password';toggle.textContent=show?'Sembunyikan':'Lihat'});
+document.getElementById('loginForm').addEventListener('submit',e=>{e.preventDefault();document.getElementById('notice').textContent='Tampilan demo saja — autentikasi belum tersambung.'});
+</script>
+</body></html>
